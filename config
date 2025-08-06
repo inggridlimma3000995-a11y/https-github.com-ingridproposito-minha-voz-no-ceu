@@ -1,0 +1,7 @@
+[core]
+	repositoryformatversion = 1
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://github.com/ingrid-proposito/minha-voz-no-ceu.git
